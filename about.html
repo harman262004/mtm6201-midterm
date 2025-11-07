@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaf and Fork</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+      <header class="site-header" role="banner">
+<div class="container flex between center">
+    <a class="logo" href="index.html">Leaf and fork</a>
+    <!-- Checkbox toggles nav on small screens -->
+      <input type="checkbox" id="navcheck" class="navcheck" aria-label="Toggle navigation">
+      <label for="navcheck" class="nav-toggle" aria-hidden="true" title="Toggle navigation">☰</label>
+
+    <nav class="nav" role="navigation" aria-lable="primary">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a  href="plans.html">Plans</a></li>
+            <li><a class="active" href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+</div>
+    </header>
+    <main id="main" class="container">
+        <header class="page-header">
+            <h1>About Fork and Leaf</h1>
+          <p class="lead">We’re a small team of certified nutritionists helping students and busy professionals eat well.</p>   
+        </header>
+         <section class="grid-2">
+        <div>
+        <h2>Our approach</h2>
+        <p>We use motivational interviewing and small habit loops to make change sustainable. No crash diets.</p>
+        <ul>
+        <li>Inclusive, culturally aware guidance</li>
+        <li>Easy prep recipes and batch cooking</li>
+        <li>Clear grocery lists and budgeting</li>
+        </ul>
+        </div>
+
+         <section id="contact" class="contact card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact us</h2>
+      <form>
+        <p id="contact-help" class="visually-hidden">All fields are required.</p>
+        <label> Name
+          <input type="text" name="name" required>
+        </label>
+        <label> Email
+          <input type="email" name="email" required>
+        </label>
+        <label> Your goal
+          <textarea name="message" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+</section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <p>&copy; <span class="year">2025</span> Leaf &amp; Fork Nutrition.</p>
+      
+<ul class="social" aria-label="Social links">
+    <li><a href="">Instagram</a></li>
+    <li><a href="">LinkedIn</a></li>
+</ul>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fork Nutritionist</title>
+    <link rel="stylesheet" href="style.css" />
+    
+</head>
+
+<body>
+<!-- header and css for mobile nav -->
+ <header class="site-header" role="banner">
+<div class="container flex between center">
+    <a class="logo" href="index.html">Leaf and fork</a>
+    <!-- Checkbox toggles nav on small screens -->
+      <input type="checkbox" id="navcheck" class="navcheck" aria-label="Toggle navigation">
+      <label for="navcheck" class="nav-toggle" aria-hidden="true" title="Toggle navigation">☰</label>
+
+    <nav class="nav" role="navigation" aria-lable="primary">
+        <ul class="nav-list">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+</div>
+
+ </header>
+ <main>
+    <!-- hero section with responsive images -->
+     <section class="hero"> 
+        <picture>
+            <source srcset="Images/hero-1280.jpg" media="(min-width: 700px)"> 
+            <img src="Images/hero-640.jpg" alt="Bowl of fresh meal" width="1280" height="720" >
+        </picture>
+            <div class="hero-inner container">
+            <h1 class="animation-fadeup">Heathly dite plans for healthy life</h1>
+            <p class="lead animation-fadeup"> Work 1:1 with a certified nutritionist to build habits you can keep. In-person in Ottawa or online.</p>
+                <a class="btn cta" href="plans.html"> See meal plans</a>
+            </div>
+
+        
+
+     </section>
+     <!-- Highlights -->
+    <section class="highlights container" aria-labelledby="why-title">
+      <h2 id="why-title">Why Leaf and Fork?</h2>
+      <ul class="feature-grid">
+        <li class="card pop"><h3>Personalized</h3><p>Plans tailored to your culture, budget, and schedule.</p></li>
+        <li class="card pop"><h3>Evidence-based</h3><p>Advice grounded in current research and Canada’s Food Guide.</p></li>
+        <li class="card pop"><h3>Flexible</h3><p>Meal plans that adapt as your goals evolve.</p></li>
+      </ul>
+    </section>
+
+    <!-- Featured plan -->
+    <section class="featured container grid-2" aria-labelledby="feat-title">
+      <div>
+        <h2 id="feat-title">Starter plan</h2>
+        <p>Four-week program with check-ins, shopping lists, and easy recipes.</p>
+        <a class="btn" href="plans.html">Compare all plans</a>
+      </div>
+      
+        <picture>
+    <source srcset="Images/salad-800.jpg" media="(min-width: 700px)">
+    <img src="Images/salad-400.jpg" alt="Colourful salad bowl with grains and greens" width="800" height="533">
+    </picture>
+        
+      
+    </section>
+
+     <!-- Testimonials -->
+    <section class="testimonials" aria-labelledby="say-title">
+      <div class="container">
+        <h2 id="say-title">Clients say</h2>
+    <article class="testimonial card">
+    <img class="avatar" src="Images/avatar-100.jpg" srcset="Images/avatar-100.jpg 100w, Images/avatar-200.jpg 200w" sizes="100px" alt="Portrait of Anna" width="80" height="80">
+    <blockquote>
+    <p>“The weekly check-ins kept me accountable without stress. I actually enjoy cooking now.”</p>
+        <footer>— Anna, student in Ottawa</footer>
+   </blockquote>
+    </article>
+      </div>
+    </section>
+
+     <!-- Call to action -->
+    <section class="cta-strip" aria-labelledby="cta-title">
+    <div class="container flex between center">
+    <h2 id="cta-title">Ready to start?</h2>
+    <a class="btn cta" href="about.html#contact">Book a free consult</a>
+    </div>
+    </section>
+  </main>
+<footer class="site-footer" role="contentinfo">
+<div class="container footer-grid">
+      
+<p>&copy; <span class="year">2025</span> Leaf &amp; Fork Nutrition. All rights reserved.</p>
+<ul class="social" aria-label="Social links">
+<li><a href="" aria-label="Instagram">Instagram</a></li>
+ <li><a href="" aria-label="LinkedIn">LinkedIn</a></li>
+</ul>
+</div>
+  </footer>
+
+ </main>
+
+ 
+</body>
+
+</html>

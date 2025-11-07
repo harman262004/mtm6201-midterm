@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <header class="site-header" role="banner">
+<div class="container flex between center">
+    <a class="logo" href="index.html">Leaf and fork</a>
+    <!-- Checkbox toggles nav on small screens -->
+      <input type="checkbox" id="navcheck" class="navcheck" aria-label="Toggle navigation">
+      <label for="navcheck" class="nav-toggle" aria-hidden="true" title="Toggle navigation">☰</label>
+
+    <nav class="nav" role="navigation" aria-lable="primary">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="plans.html">Plans</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+</div>
+
+ </header>
+ <main id="main" class="container">
+    <header class="page-header">
+      <h1>Choose a plan</h1>
+      <p class="lead">Every plan includes grocery lists, recipes, and messaging support.</p>
+    </header>
+
+<section class="plans-grid" aria-label="Plan comparison">
+      <article class="plan card pop">
+    <h2>Starter</h2>
+    <p class="price">$99</p>
+    <ul>
+    <li>4-week meal plan</li>
+    <li>2 check-ins</li>
+    <li>Beginner recipes</li>
+    </ul>
+<a class="btn" href="about.html">Get started</a>
+       </article>
+       <article class="plan card popular" aria-label="Most popular plan">
+        <h2>Balanced</h2>
+        <p class="badge" aria-hidden="true">Popular</p>
+        <p class="price">$179</p>
+        <ul>
+        <li>8-week plan</li>
+        <li>Weekly check-ins</li>
+        <li>Macro guidance</li>
+        </ul>
+        <a class="btn cta" href="about.html">Choose Balanced</a>
+    </article>
+    <article class="plan card pop">
+        <h2>Performance</h2>
+        <p class="price">$259</p>
+        <ul>
+        <li>12-week plan</li>
+        <li>Coach messaging</li>
+        <li>Advanced tracking</li>
+        </ul>
+        <a class="btn" href="about.html">Talk to us</a>
+</article>
+    </section>
+  
+ </main>
+ 
+  <footer class="site-footer" role="contentinfo">
+<div class="container footer-grid">
+<p>&copy; <span class="year">2025</span> Leaf &amp; Fork Nutrition.</p>
+<ul class="social" aria-label="Social links">
+<li><a href="">Instagram</a></li>
+<li><a href="">LinkedIn</a></li>
+</ul>
+</div>
+  </footer>
+</body>
+</html>
